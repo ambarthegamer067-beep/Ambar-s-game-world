@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Chakra Petch", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #0b0e14;
+    color: #f1f5f9;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek scrollbars for showroom/garage drawers */
+.empire-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.empire-scroll::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.5);
+}
+.empire-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 3px;
+}
+.empire-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.55);
+}
+
+/* BMW M subtle 3-stripe accent divider */
+.m-stripe-bar {
+  background: linear-gradient(90deg, #0066b1 0%, #0066b1 33.33%, #1c69d4 33.33%, #1c69d4 66.66%, #e7222e 66.66%, #e7222e 100%);
+}
+
+@keyframes prisonSlam {
+  0% {
+    transform: translateY(-100%);
+  }
+  72% {
+    transform: translateY(2%);
+  }
+  100% {
+    transform: translateY(0%);
+  }
+}
+
+.prison-bars-slam {
+  animation: prisonSlam 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes sirenStrobe {
+  0%, 100% {
+    box-shadow: inset 60px 0 110px -25px rgba(239, 68, 68, 0.55), inset -60px 0 110px -25px rgba(59, 130, 246, 0.15);
+  }
+  50% {
+    box-shadow: inset 60px 0 110px -25px rgba(239, 68, 68, 0.15), inset -60px 0 110px -25px rgba(59, 130, 246, 0.55);
+  }
+}
+
+.arrest-strobe {
+  animation: sirenStrobe 0.55s ease-in-out infinite;
+}

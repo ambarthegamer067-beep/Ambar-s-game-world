@@ -1,0 +1,6 @@
+{
+  "name": "Shahdol BMW Empire",
+  "description": "Open-world 3D BMW driving and dealership empire game set across Shahdol, Madhya Pradesh, featuring every major BMW series.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
